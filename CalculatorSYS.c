@@ -47,7 +47,6 @@ void basicOperaion()
                     break;
         }
     }
-    
 }
 void scientificOperation();
 void expressionOperation();
@@ -58,7 +57,7 @@ int main()
     
     while(ex == 1)
     {
-        printf("\tSelect a Choice which is Applicable: \n1. Basic Operation\n2. Scientific Operation\n3. Expression Operation\n 4. EXIT");
+        printf("\tSelect a Choice which is Applicable: \n1. Basic Operation\n2. Scientific Operation\n3. Expression Operation\n 4. EXIT\nYour Choice:");
         scanf("%d",&choice);
         switch(choice)
         {
