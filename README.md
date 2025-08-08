@@ -1,4 +1,6 @@
+```markdown
 # 🧮 Calculator System
+
 A modular and extensible calculator application built to perform basic arithmetic, scientific computations, and intelligent expression parsing. Designed with clarity, scalability, and real-world usability in mind, this project showcases core programming principles and serves as a foundation for future enhancements.
 
 ---
@@ -59,3 +61,73 @@ cd calculator-system
 
 # Run the calculator (example for Python)
 python main.py
+```
+
+> For Java or C implementations, compile and run the respective main files.
+
+---
+
+## 🚀 Usage
+
+- Launch the calculator via terminal or GUI
+- Choose operation type: Basic / Scientific / Expression
+- Input values or expressions
+- View results and optionally save history
+
+---
+
+## 📁 Project Structure
+
+```plaintext
+calculator-system/
+│
+├── src/
+│   ├── basic_operations/
+│   ├── scientific_operations/
+│   ├── parser/
+│   └── utils/
+│
+├── assets/         # Icons, stylesheets (if GUI)
+├── tests/          # Unit tests
+├── README.md
+└── LICENSE
+```
+
+---
+
+## 🖼️ Screenshots
+
+> *(Add screenshots or demo GIFs here once UI is implemented)*  
+> You can use tools like Snipping Tool, OBS Studio, or Canva to create visuals.
+
+---
+
+## 🔮 Future Enhancements
+
+- 🎙️ Voice input using Speech Recognition
+- 🧠 Natural language queries: “What is the square root of 144?”
+- 📱 Mobile version using React Native or Flutter
+- 📊 History log and export to CSV
+- 🔐 User authentication and personalized settings
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! If you'd like to improve features, fix bugs, or add new modules:
+
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature-name`)
+3. Commit your changes (`git commit -m 'Add feature'`)
+4. Push to the branch (`git push origin feature-name`)
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+```
