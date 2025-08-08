@@ -1,4 +1,3 @@
-```markdown
 # 🧮 Calculator System
 
 A modular and extensible calculator application built to perform basic arithmetic, scientific computations, and intelligent expression parsing. Designed with clarity, scalability, and real-world usability in mind, this project showcases core programming principles and serves as a foundation for future enhancements.
