@@ -3,7 +3,7 @@
 #include<math.h>
 #include<string.h>
 
-#define M_PI 3.14159265358979323846
+#define M_PI 3.14159265358979323846 //Define PI for trigonometric calculations
 
 int inputAB(int *a, int *b)
 {
