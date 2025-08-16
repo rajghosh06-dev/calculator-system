@@ -5,7 +5,7 @@
 
 #define M_PI 3.14159265358979323846 //Define PI for trigonometric calculations
 
-int inputAB(int *a, int *b)
+int inputAB(int *a, int *b) //reusable function to take two Inputs
 {
     printf("Enter A value: ");
     scanf("%d",a);
